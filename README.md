@@ -4,7 +4,11 @@
 
 ## عن التطبيق
 
-تطبيق «آيات» هو تطبيق للقرآن الكريم مصمم ليكون سهل الاستخدام للمكفوفين وضعاف البصر، مع دعم كامل لقارئات الشاشة، ليتيح قراءة آيات القرآن الكريم والتنقل بينها بسهولة ويسر. الإصدار الحالي: 11.36.
+تطبيق «آيات» هو تطبيق للقرآن الكريم مصمم ليكون سهل الاستخدام للمكفوفين وضعاف البصر، مع دعم كامل لقارئات الشاشة، ليتيح قراءة آيات القرآن الكريم والتنقل بينها بسهولة ويسر. الإصدار الحالي: 11.38.
+
+الجديد في 11.38:
+- عيّنة البسملة بصوت القارئ نفسه.
+- تحسين نطق سورة الملك.
 
 الجديد في 11.36:
 - أيقونة جديدة للتطبيق: الكعبة المشرفة والهلال.
@@ -48,13 +52,14 @@
 - ثلاث مرجعيات.
 
 ## تنزيل التطبيق
+- أندرويد (APK مباشر): https://github.com/mohammad-hassan-ayat/ayat/releases/download/v11.38/ayat-11.38.apk
 - أندرويد: https://drive.google.com/file/d/16m_P-3ZTe6Z70DLFh5_krfV3vpxl5YFB/view?usp=drivesdk
 - آيفون: https://drive.google.com/file/d/1kGAgo0aV3K57DvY_LRCWhLevCdDxKdfU/view?usp=drivesdk
-- إصدار GitHub v11.36: https://github.com/mohammad-hassan-ayat/ayat/releases/tag/v11.36
+- إصدار GitHub v11.38: https://github.com/mohammad-hassan-ayat/ayat/releases/tag/v11.38
 
 ## فيديو تعريفي
-https://youtu.be/iMA0HQHTDao
-https://youtu.be/KbJOmcwuqvE
+- شرح تطبيق آيات للمكفوفين: https://youtu.be/iMA0HQHTDao
+- شرح إضافي لاستخدام تطبيق آيات: https://youtu.be/KbJOmcwuqvE
 
 ## ملاحظة
 هذا المستودع مخصص للتعريف بالتطبيق وتوفير روابط تنزيله، ولا يحتوي على الكود المصدري للتطبيق.
