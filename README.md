@@ -4,10 +4,15 @@
 
 مميزات التطبيق:
 - 62 قارئًا يدعم التشغيل آيةً آيةً أو السورة كاملة.
+- بحث القراء للوصول السريع إلى القارئ المطلوب.
 - واجهة سهلة الاستخدام متوافقة مع قارئ الشاشة.
 - إشعارات يومية بآيات مختارة.
 
-الإصدار الحالي: 11.41.
+الإصدار الحالي: 11.42.
+
+
+الجديد في 11.42:
+- بحث القراء.
 
 
 الجديد في 11.41:
@@ -78,7 +83,7 @@
 
 ![إجمالي التنزيلات](https://img.shields.io/github/downloads/mohammad-hassan-ayat/ayat/total)
 
-- أندرويد (APK مباشر): https://github.com/mohammad-hassan-ayat/ayat/releases/download/v11.41/ayat-11.41.apk
+- أندرويد (APK مباشر): https://github.com/mohammad-hassan-ayat/ayat/releases/download/v11.42/ayat-11.42.apk
 - أندرويد: https://drive.google.com/file/d/16m_P-3ZTe6Z70DLFh5_krfV3vpxl5YFB/view?usp=drivesdk
 - آيفون: https://drive.google.com/file/d/1kGAgo0aV3K57DvY_LRCWhLevCdDxKdfU/view?usp=drivesdk
-- إصدار GitHub v11.41: https://github.com/mohammad-hassan-ayat/ayat/releases/tag/v11.41
+- إصدار GitHub v11.42: https://github.com/mohammad-hassan-ayat/ayat/releases/tag/v11.42
